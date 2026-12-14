@@ -1,0 +1,1120 @@
+-4362,NewSceneConfig,SceneConfig,0,10
+	@,Transform,-4386,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-4388,SceneConfigInfo,True
+		doorList,@Transform,-4390
+		npcList,@Transform,-4392
+		batteryList,@Transform,-4394
+		sceneId,String,11200003
+-4364,Stages,Untagged,0,1
+	@,Transform,-4396,(0'0'0),(0'0'0'1),(1'1'1)
+-4600,11200023,Untagged,0,11
+	@,Transform,-4422,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-5068,SceneStageInfo,True
+		playerSpawnList,@Transform,-4606
+		doorList,@Transform,-4616
+		triggerList,@Transform,-4602
+		npcList,@Transform,-4620
+		batteryList,@Transform,-4618
+		runeList,@Transform,-4608
+		breakableList,@Transform,-4610
+		initRoom,SceneRoom,
+		playerRebirthList,@Transform,-4622
+		regionRoot,@Transform,0
+-4908,Triggers,Untagged,0,16
+	@,Transform,-4602,(0'0'0),(0'0'0'1),(1'1'1)
+-5128,Tent-group1-monster1-Room,Untagged,2,2
+	@,Transform,-4910,(0'0'0),(0'0'0'1),(1'1'1)
+	@,BoxCollider,-6394,True,(0'0'0),(1'1'1),none
+	@,MonoBehaviour,-6396,SceneRoom,True
+		roomId,Int32,13600034
+		groupId,Int32,0
+		enable,Boolean,True
+		triggerCount,Int32,1
+		isInfinite,Boolean,False
+		infiniteRange,Boolean,False
+-7098,RoomIconRoot,Untagged,0,0
+	@,Transform,-5130,(0'0'0),(0'0'0'1),(1'1'1)
+-6744,Tent-group1-monster1-EnemySpawnEvent,Untagged,0,0
+	@,Transform,-5132,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-8784,EnemySpawnEvent,True
+		Group,@EnemySpawnGroup,-6986
+		eventId,Int32,10033
+		enable,Boolean,True
+-5200,Tent-group1-monster2-Room,Untagged,2,2
+	@,Transform,-4912,(0'0'0),(0'0'0'1),(1'1'1)
+	@,BoxCollider,-6982,True,(0'0'0),(1'1'1),none
+	@,MonoBehaviour,-6984,SceneRoom,True
+		roomId,Int32,13600035
+		groupId,Int32,0
+		enable,Boolean,True
+		triggerCount,Int32,1
+		isInfinite,Boolean,False
+		infiniteRange,Boolean,False
+-7236,RoomIconRoot,Untagged,0,0
+	@,Transform,-5202,(0'0'0),(0'0'0'1),(1'1'1)
+-7296,Tent-group1-monster2-EnemySpawnEvent,Untagged,0,0
+	@,Transform,-5204,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-8384,EnemySpawnEvent,True
+		Group,@EnemySpawnGroup,-7150
+		eventId,Int32,10034
+		enable,Boolean,True
+-6026,Tent-group1-monster3-Room,Untagged,2,2
+	@,Transform,-4914,(0'0'0),(0'0'0'1),(1'1'1)
+	@,BoxCollider,-7312,True,(0'0'0),(1'1'1),none
+	@,MonoBehaviour,-7314,SceneRoom,True
+		roomId,Int32,13600036
+		groupId,Int32,0
+		enable,Boolean,True
+		triggerCount,Int32,1
+		isInfinite,Boolean,False
+		infiniteRange,Boolean,False
+-6306,RoomIconRoot,Untagged,0,0
+	@,Transform,-6028,(0'0'0),(0'0'0'1),(1'1'1)
+-6722,Tent-group1-monster3-EnemySpawnEvent,Untagged,0,0
+	@,Transform,-6030,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-7712,EnemySpawnEvent,True
+		Group,@EnemySpawnGroup,-6942
+		eventId,Int32,10035
+		enable,Boolean,True
+-5320,Tent-group1-monster4-Room,Untagged,2,2
+	@,Transform,-4916,(0'0'0),(0'0'0'1),(1'1'1)
+	@,BoxCollider,-6586,True,(0'0'0),(1'1'1),none
+	@,MonoBehaviour,-6588,SceneRoom,True
+		roomId,Int32,13600037
+		groupId,Int32,0
+		enable,Boolean,True
+		triggerCount,Int32,1
+		isInfinite,Boolean,False
+		infiniteRange,Boolean,False
+-6822,RoomIconRoot,Untagged,0,0
+	@,Transform,-5322,(0'0'0),(0'0'0'1),(1'1'1)
+-6176,Tent-group1-monster4-EnemySpawnEvent,Untagged,0,0
+	@,Transform,-5324,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-8028,EnemySpawnEvent,True
+		Group,@EnemySpawnGroup,-6398
+		eventId,Int32,10036
+		enable,Boolean,True
+-6068,Tent-group2-monster1-Room,Untagged,2,2
+	@,Transform,-4918,(0'0'0),(0'0'0'1),(1'1'1)
+	@,BoxCollider,-6954,True,(0'0'0),(1'1'1),none
+	@,MonoBehaviour,-6956,SceneRoom,True
+		roomId,Int32,13600038
+		groupId,Int32,0
+		enable,Boolean,True
+		triggerCount,Int32,1
+		isInfinite,Boolean,False
+		infiniteRange,Boolean,False
+-7016,RoomIconRoot,Untagged,0,0
+	@,Transform,-6070,(0'0'0),(0'0'0'1),(1'1'1)
+-6808,Tent-group2-monster1-EnemySpawnEvent,Untagged,0,0
+	@,Transform,-6072,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-8764,EnemySpawnEvent,True
+		Group,@EnemySpawnGroup,-7300
+		eventId,Int32,10037
+		enable,Boolean,True
+-6008,Tent-group2-monster2-Room,Untagged,2,2
+	@,Transform,-4920,(0'0'0),(0'0'0'1),(1'1'1)
+	@,BoxCollider,-7316,True,(0'0'0),(1'1'1),none
+	@,MonoBehaviour,-7318,SceneRoom,True
+		roomId,Int32,13600039
+		groupId,Int32,0
+		enable,Boolean,True
+		triggerCount,Int32,1
+		isInfinite,Boolean,False
+		infiniteRange,Boolean,False
+-6412,RoomIconRoot,Untagged,0,0
+	@,Transform,-6010,(0'0'0),(0'0'0'1),(1'1'1)
+-7208,Tent-group2-monster2-EnemySpawnEvent,Untagged,0,0
+	@,Transform,-6012,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-8346,EnemySpawnEvent,True
+		Group,@EnemySpawnGroup,-6846
+		eventId,Int32,10038
+		enable,Boolean,True
+-5156,Tent-group2-monster3-Room,Untagged,2,2
+	@,Transform,-4922,(0'0'0),(0'0'0'1),(1'1'1)
+	@,BoxCollider,-6406,True,(0'0'0),(1'1'1),none
+	@,MonoBehaviour,-6408,SceneRoom,True
+		roomId,Int32,13600040
+		groupId,Int32,0
+		enable,Boolean,True
+		triggerCount,Int32,1
+		isInfinite,Boolean,False
+		infiniteRange,Boolean,False
+-6620,RoomIconRoot,Untagged,0,0
+	@,Transform,-5158,(0'0'0),(0'0'0'1),(1'1'1)
+-6856,Tent-group2-monster3-EnemySpawnEvent,Untagged,0,0
+	@,Transform,-5160,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-7598,EnemySpawnEvent,True
+		Group,@EnemySpawnGroup,-7114
+		eventId,Int32,10039
+		enable,Boolean,True
+-5662,Tent-group2-monster4-Room,Untagged,2,2
+	@,Transform,-4924,(0'0'0),(0'0'0'1),(1'1'1)
+	@,BoxCollider,-7224,True,(0'0'0),(1'1'1),none
+	@,MonoBehaviour,-7226,SceneRoom,True
+		roomId,Int32,13600041
+		groupId,Int32,0
+		enable,Boolean,True
+		triggerCount,Int32,1
+		isInfinite,Boolean,False
+		infiniteRange,Boolean,False
+-6556,RoomIconRoot,Untagged,0,0
+	@,Transform,-5664,(0'0'0),(0'0'0'1),(1'1'1)
+-6520,Tent-group2-monster4-EnemySpawnEvent,Untagged,0,0
+	@,Transform,-5666,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-7854,EnemySpawnEvent,True
+		Group,@EnemySpawnGroup,-7210
+		eventId,Int32,10040
+		enable,Boolean,True
+-5784,Tent-group3-monster1-Room,Untagged,2,2
+	@,Transform,-4926,(0'0'0),(0'0'0'1),(1'1'1)
+	@,BoxCollider,-6400,True,(0'0'0),(1'1'1),none
+	@,MonoBehaviour,-6402,SceneRoom,True
+		roomId,Int32,13600042
+		groupId,Int32,0
+		enable,Boolean,True
+		triggerCount,Int32,1
+		isInfinite,Boolean,False
+		infiniteRange,Boolean,False
+-6486,RoomIconRoot,Untagged,0,0
+	@,Transform,-5786,(0'0'0),(0'0'0'1),(1'1'1)
+-6286,Tent-group3-monster1-EnemySpawnEvent,Untagged,0,0
+	@,Transform,-5788,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-8032,EnemySpawnEvent,True
+		Group,@EnemySpawnGroup,-7048
+		eventId,Int32,10041
+		enable,Boolean,True
+-5598,Tent-group3-monster2-Room,Untagged,2,2
+	@,Transform,-4928,(0'0'0),(0'0'0'1),(1'1'1)
+	@,BoxCollider,-7134,True,(0'0'0),(1'1'1),none
+	@,MonoBehaviour,-7136,SceneRoom,True
+		roomId,Int32,13600043
+		groupId,Int32,0
+		enable,Boolean,True
+		triggerCount,Int32,1
+		isInfinite,Boolean,False
+		infiniteRange,Boolean,False
+-6260,RoomIconRoot,Untagged,0,0
+	@,Transform,-5600,(0'0'0),(0'0'0'1),(1'1'1)
+-7040,Tent-group3-monster2-EnemySpawnEvent,Untagged,0,0
+	@,Transform,-5602,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-7414,EnemySpawnEvent,True
+		Group,@EnemySpawnGroup,-6966
+		eventId,Int32,10042
+		enable,Boolean,True
+-5496,Tent-group3-monster3-Room,Untagged,2,2
+	@,Transform,-4930,(0'0'0),(0'0'0'1),(1'1'1)
+	@,BoxCollider,-7002,True,(0'0'0),(1'1'1),none
+	@,MonoBehaviour,-7004,SceneRoom,True
+		roomId,Int32,13600044
+		groupId,Int32,0
+		enable,Boolean,True
+		triggerCount,Int32,1
+		isInfinite,Boolean,False
+		infiniteRange,Boolean,False
+-6674,RoomIconRoot,Untagged,0,0
+	@,Transform,-5498,(0'0'0),(0'0'0'1),(1'1'1)
+-7172,Tent-group3-monster3-EnemySpawnEvent,Untagged,0,0
+	@,Transform,-5500,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-8184,EnemySpawnEvent,True
+		Group,@EnemySpawnGroup,-6390
+		eventId,Int32,10043
+		enable,Boolean,True
+-5546,Tent-group3-monster4-Room,Untagged,2,2
+	@,Transform,-4932,(0'0'0),(0'0'0'1),(1'1'1)
+	@,BoxCollider,-6534,True,(0'0'0),(1'1'1),none
+	@,MonoBehaviour,-6536,SceneRoom,True
+		roomId,Int32,13600045
+		groupId,Int32,0
+		enable,Boolean,True
+		triggerCount,Int32,1
+		isInfinite,Boolean,False
+		infiniteRange,Boolean,False
+-6554,RoomIconRoot,Untagged,0,0
+	@,Transform,-5548,(0'0'0),(0'0'0'1),(1'1'1)
+-7222,Tent-group3-monster4-EnemySpawnEvent,Untagged,0,0
+	@,Transform,-5550,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-8320,EnemySpawnEvent,True
+		Group,@EnemySpawnGroup,-6728
+		eventId,Int32,10044
+		enable,Boolean,True
+-5524,Tent-group4-monster1-Room,Untagged,2,2
+	@,Transform,-4934,(0'0'0),(0'0'0'1),(1'1'1)
+	@,BoxCollider,-6480,True,(0'0'0),(1'1'1),none
+	@,MonoBehaviour,-6482,SceneRoom,True
+		roomId,Int32,13600046
+		groupId,Int32,0
+		enable,Boolean,True
+		triggerCount,Int32,1
+		isInfinite,Boolean,False
+		infiniteRange,Boolean,False
+-7240,RoomIconRoot,Untagged,0,0
+	@,Transform,-5526,(0'0'0),(0'0'0'1),(1'1'1)
+-7146,Tent-group4-monster1-EnemySpawnEvent,Untagged,0,0
+	@,Transform,-5528,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-8002,EnemySpawnEvent,True
+		Group,@EnemySpawnGroup,-6568
+		eventId,Int32,10045
+		enable,Boolean,True
+-5472,Tent-group4-monster2-Room,Untagged,2,2
+	@,Transform,-4936,(0'0'0),(0'0'0'1),(1'1'1)
+	@,BoxCollider,-6494,True,(0'0'0),(1'1'1),none
+	@,MonoBehaviour,-6496,SceneRoom,True
+		roomId,Int32,13600047
+		groupId,Int32,0
+		enable,Boolean,True
+		triggerCount,Int32,1
+		isInfinite,Boolean,False
+		infiniteRange,Boolean,False
+-6658,RoomIconRoot,Untagged,0,0
+	@,Transform,-5474,(0'0'0),(0'0'0'1),(1'1'1)
+-6636,Tent-group4-monster2-EnemySpawnEvent,Untagged,0,0
+	@,Transform,-5476,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-8652,EnemySpawnEvent,True
+		Group,@EnemySpawnGroup,-7272
+		eventId,Int32,10046
+		enable,Boolean,True
+-5246,Tent-group4-monster3-Room,Untagged,2,2
+	@,Transform,-4938,(0'0'0),(0'0'0'1),(1'1'1)
+	@,BoxCollider,-6264,True,(0'0'0),(1'1'1),none
+	@,MonoBehaviour,-6266,SceneRoom,True
+		roomId,Int32,13600048
+		groupId,Int32,0
+		enable,Boolean,True
+		triggerCount,Int32,1
+		isInfinite,Boolean,False
+		infiniteRange,Boolean,False
+-6174,RoomIconRoot,Untagged,0,0
+	@,Transform,-5248,(0'0'0),(0'0'0'1),(1'1'1)
+-6290,Tent-group4-monster3-EnemySpawnEvent,Untagged,0,0
+	@,Transform,-5250,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-8054,EnemySpawnEvent,True
+		Group,@EnemySpawnGroup,-7144
+		eventId,Int32,10047
+		enable,Boolean,True
+-5604,Tent-group4-monster4-Room,Untagged,2,2
+	@,Transform,-4940,(0'0'0),(0'0'0'1),(1'1'1)
+	@,BoxCollider,-7256,True,(0'0'0),(1'1'1),none
+	@,MonoBehaviour,-7258,SceneRoom,True
+		roomId,Int32,13600049
+		groupId,Int32,0
+		enable,Boolean,True
+		triggerCount,Int32,1
+		isInfinite,Boolean,False
+		infiniteRange,Boolean,False
+-6834,RoomIconRoot,Untagged,0,0
+	@,Transform,-5606,(0'0'0),(0'0'0'1),(1'1'1)
+-6298,Tent-group4-monster4-EnemySpawnEvent,Untagged,0,0
+	@,Transform,-5608,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-8222,EnemySpawnEvent,True
+		Group,@EnemySpawnGroup,-6810
+		eventId,Int32,10048
+		enable,Boolean,True
+-4682,EnemySpawnList,Untagged,0,16
+	@,Transform,-4604,(0'0'0),(0'0'0'1),(1'1'1)
+-5478,Tent-group1-monster1EnemySpawnGroup,Untagged,0,2
+	@,Transform,-4684,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-6986,DefaultEnemySpawnGroup,True
+		delayTime,Single,0
+		initThreat,Single,0
+		autoHelpThreat,Single,1
+		IsDeathCamera,Boolean,False
+		room,@SceneRoom,-6396
+		roomFactor,Single,0
+-7156,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5480,(-5.1'0'7.82),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8020,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712081
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-7056,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5482,(-13.83'0'7.27),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8424,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712082
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-5162,Tent-group1-monster2EnemySpawnGroup,Untagged,0,3
+	@,Transform,-4686,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-7150,DefaultEnemySpawnGroup,True
+		delayTime,Single,0
+		initThreat,Single,0
+		autoHelpThreat,Single,1
+		IsDeathCamera,Boolean,False
+		room,@SceneRoom,-6984
+		roomFactor,Single,0
+-6772,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5164,(2.6'0'10.33),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-7580,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712083
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-6152,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5166,(0.61'0'1.97),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8208,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712084
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-6242,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5168,(-5.51'0'4.93),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-7542,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712085
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-5326,Tent-group1-monster3EnemySpawnGroup,Untagged,0,4
+	@,Transform,-4688,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-6942,DefaultEnemySpawnGroup,True
+		delayTime,Single,0
+		initThreat,Single,0
+		autoHelpThreat,Single,1
+		IsDeathCamera,Boolean,False
+		room,@SceneRoom,-7314
+		roomFactor,Single,0
+-6280,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5328,(16.06'0'9.27),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8248,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712086
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-6238,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5330,(7.28'0'10.66),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8382,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712087
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-7228,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5332,(6.2'0'2.98),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8536,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712088
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-6900,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5334,(15.06'0'1.28),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-7898,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712089
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-5926,Tent-group1-monster4EnemySpawnGroup,Untagged,0,4
+	@,Transform,-4690,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-6398,DefaultEnemySpawnGroup,True
+		delayTime,Single,0
+		initThreat,Single,0
+		autoHelpThreat,Single,1
+		IsDeathCamera,Boolean,False
+		room,@SceneRoom,-6588
+		roomFactor,Single,0
+-6498,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5928,(0.09'0'-10.92),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8682,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712090
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-6886,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5930,(-9'0'-12.9),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-7726,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712091
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-6438,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5932,(-8.01'0'-19.21),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-7512,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712092
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-6424,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5934,(1.89'0'-17.37),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8572,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712093
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-5170,Tent-group2-monster1EnemySpawnGroup,Untagged,0,2
+	@,Transform,-4692,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-7300,DefaultEnemySpawnGroup,True
+		delayTime,Single,0
+		initThreat,Single,0
+		autoHelpThreat,Single,1
+		IsDeathCamera,Boolean,False
+		room,@SceneRoom,-6956
+		roomFactor,Single,0
+-6246,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5172,(5.13'0'-9.14),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8318,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712081
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-7298,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5174,(13.94'0'-11.45),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-7530,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712082
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-5302,Tent-group2-monster2EnemySpawnGroup,Untagged,0,3
+	@,Transform,-4694,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-6846,DefaultEnemySpawnGroup,True
+		delayTime,Single,0
+		initThreat,Single,0
+		autoHelpThreat,Single,1
+		IsDeathCamera,Boolean,False
+		room,@SceneRoom,-7318
+		roomFactor,Single,0
+-6812,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5304,(-11.19'0'7.3),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-7688,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712083
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-7106,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5306,(-1.85'0'4.77),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-7880,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712084
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-6440,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5308,(-9.87'0'-0.31),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8700,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712085
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-5346,Tent-group2-monster3EnemySpawnGroup,Untagged,0,4
+	@,Transform,-4696,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-7114,DefaultEnemySpawnGroup,True
+		delayTime,Single,0
+		initThreat,Single,0
+		autoHelpThreat,Single,1
+		IsDeathCamera,Boolean,False
+		room,@SceneRoom,-6408
+		roomFactor,Single,0
+-7154,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5348,(8'0'-4.8),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-7488,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712086
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-7142,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5350,(19'0'-4.8),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-7704,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712087
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-7078,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5352,(12.5'0'-0.9),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8182,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712088
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-6508,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5354,(15.8'0'-9.5),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-7732,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712089
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-6074,Tent-group2-monster4EnemySpawnGroup,Untagged,0,4
+	@,Transform,-4698,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-7210,DefaultEnemySpawnGroup,True
+		delayTime,Single,0
+		initThreat,Single,0
+		autoHelpThreat,Single,1
+		IsDeathCamera,Boolean,False
+		room,@SceneRoom,-7226
+		roomFactor,Single,0
+-6988,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-6076,(-0.5'0'8.9),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-7962,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712090
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-6154,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-6078,(9.6'0'14.1),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8120,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712091
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-6672,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-6080,(6.4'0'7.5),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-7442,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712092
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-6198,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-6082,(0.4'0'14.7),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8518,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712093
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-5258,Tent-group3-monster1EnemySpawnGroup,Untagged,0,2
+	@,Transform,-4700,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-7048,DefaultEnemySpawnGroup,True
+		delayTime,Single,0
+		initThreat,Single,0
+		autoHelpThreat,Single,1
+		IsDeathCamera,Boolean,False
+		room,@SceneRoom,-6402
+		roomFactor,Single,0
+-6346,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5260,(12.14'0'-8.61),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-7536,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712081
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-6258,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5262,(3.8'0'-14.2),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8074,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712082
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-5678,Tent-group3-monster2EnemySpawnGroup,Untagged,0,3
+	@,Transform,-4702,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-6966,DefaultEnemySpawnGroup,True
+		delayTime,Single,0
+		initThreat,Single,0
+		autoHelpThreat,Single,1
+		IsDeathCamera,Boolean,False
+		room,@SceneRoom,-7136
+		roomFactor,Single,0
+-6814,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5680,(-8.19'0'11.46),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8008,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712083
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-6322,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5682,(-7.12'0'5.44),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8202,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712084
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-7046,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5684,(1.41'0'9.01),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8694,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712085
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-5808,Tent-group3-monster3EnemySpawnGroup,Untagged,0,4
+	@,Transform,-4704,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-6390,DefaultEnemySpawnGroup,True
+		delayTime,Single,0
+		initThreat,Single,0
+		autoHelpThreat,Single,1
+		IsDeathCamera,Boolean,False
+		room,@SceneRoom,-7004
+		roomFactor,Single,0
+-7238,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5810,(13.03'0'9.69),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8658,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712086
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-6202,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5812,(16.43'0'5.62),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-7506,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712087
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-6714,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5814,(6.3'0'5.25),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8274,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712088
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-7266,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5816,(11.12'0'1.29),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8312,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712089
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-5628,Tent-group3-monster4EnemySpawnGroup,Untagged,0,4
+	@,Transform,-4706,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-6728,DefaultEnemySpawnGroup,True
+		delayTime,Single,0
+		initThreat,Single,0
+		autoHelpThreat,Single,1
+		IsDeathCamera,Boolean,False
+		room,@SceneRoom,-6536
+		roomFactor,Single,0
+-6930,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5630,(5.34'0'8.53),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-7766,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712090
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-7192,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5632,(3.8'0'2.12),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8706,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712091
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-6392,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5634,(-2.2'0'2.61),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-7574,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712092
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-7020,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5636,(-3.58'0'5.61),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8724,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712093
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-5760,Tent-group4-monster1EnemySpawnGroup,Untagged,0,2
+	@,Transform,-4708,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-6568,DefaultEnemySpawnGroup,True
+		delayTime,Single,0
+		initThreat,Single,0
+		autoHelpThreat,Single,1
+		IsDeathCamera,Boolean,False
+		room,@SceneRoom,-6482
+		roomFactor,Single,0
+-6610,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5762,(5.32'0'16.19),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8814,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712081
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-6540,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5764,(-1.39'0'10.42),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8474,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712082
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-5752,Tent-group4-monster2EnemySpawnGroup,Untagged,0,3
+	@,Transform,-4710,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-7272,DefaultEnemySpawnGroup,True
+		delayTime,Single,0
+		initThreat,Single,0
+		autoHelpThreat,Single,1
+		IsDeathCamera,Boolean,False
+		room,@SceneRoom,-6496
+		roomFactor,Single,0
+-6364,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5754,(14.4'0'4.7),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8688,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712083
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-6874,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5756,(7.6'0'4.49),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-7586,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712084
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-6530,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5758,(9.14'0'-2.14),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8590,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712085
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-5980,Tent-group4-monster3EnemySpawnGroup,Untagged,0,4
+	@,Transform,-4712,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-7144,DefaultEnemySpawnGroup,True
+		delayTime,Single,0
+		initThreat,Single,0
+		autoHelpThreat,Single,1
+		IsDeathCamera,Boolean,False
+		room,@SceneRoom,-6266
+		roomFactor,Single,0
+-6192,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5982,(-1.68'0'-10.25),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8832,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712086
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-6256,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5984,(2.1'0'-15.62),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-7568,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712087
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-6720,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5986,(-7.5'0'-12.48),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-7810,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712088
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-7068,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5988,(-5.92'0'-20.35),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-7374,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712089
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-5146,Tent-group4-monster4EnemySpawnGroup,Untagged,0,4
+	@,Transform,-4714,(0'0'0),(0'0'0'1),(1'1'1)
+	@,MonoBehaviour,-6810,DefaultEnemySpawnGroup,True
+		delayTime,Single,0
+		initThreat,Single,0
+		autoHelpThreat,Single,1
+		IsDeathCamera,Boolean,False
+		room,@SceneRoom,-7258
+		roomFactor,Single,0
+-6854,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5148,(-8.38'0'3.02),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-7834,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712090
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-7086,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5150,(-5.01'0'-2.87),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-8500,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712091
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-7092,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5152,(-14.6'0'1.82),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-7390,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712092
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-6404,EnemySpawnPosition,Untagged,0,0
+	@,Transform,-5154,(-13.07'0'-6.7),(0'0'0'1),(1'0.5'1)
+	@,MonoBehaviour,-7592,EnemySpawnPosition,True
+		enemyTypeID,Int32,10712093
+		occurId,Int32,0
+		patrolId,Int32,0
+		rebirthTime,Single,0
+		groupMemberIndex,Int32,0
+		groupId,Int32,0
+		delayTime,Single,0
+		campId,Int32,-1
+		Battery,BatteryController,
+-4630,PlayerSpawnList,Untagged,0,0
+	@,Transform,-4606,(0'0'0),(0'0'0'1),(1'1'1)
+-4898,RuneSpawnList,Untagged,0,0
+	@,Transform,-4608,(0'0'0),(0'0'0'1),(1'1'1)
+-5100,BreakableList,Untagged,0,0
+	@,Transform,-4610,(0'0'0),(0'0'0'1),(1'1'1)
+-5052,CameraBounds,Untagged,0,0
+	@,Transform,-4612,(0'0'0),(0'0'0'1),(1'1'1)
+-5082,ObserveBounds,Untagged,0,0
+	@,Transform,-4614,(0'0'0),(0'0'0'1),(1'1'1)
+-5014,DoorList,Untagged,0,0
+	@,Transform,-4616,(0'0'0),(0'0'0'1),(1'1'1)
+-4656,BatteryList,Untagged,0,0
+	@,Transform,-4618,(0'0'0),(0'0'0'1),(1'1'1)
+-5090,NpcList,Untagged,0,0
+	@,Transform,-4620,(0'0'0),(0'0'0'1),(1'1'1)
+-4900,PlayerRebirthList,Untagged,0,0
+	@,Transform,-4622,(0'0'0),(0'0'0'1),(1'1'1)
+-4366,Doors,Untagged,0,0
+	@,Transform,-4390,(0'0'0),(0'0'0'1),(1'1'1)
+-4368,Batterys,Untagged,0,0
+	@,Transform,-4394,(0'0'0),(0'0'0'1),(1'1'1)
+-4370,Npcs,Untagged,0,0
+	@,Transform,-4392,(0'0'0),(0'0'0'1),(1'1'1)
+-4372,Walls,Untagged,0,0
+	@,Transform,-4398,(0'0'0),(0'0'0'1),(1'1'1)
+-4374,NavmeshFlag,Untagged,0,1
+	@,Transform,-4400,(0'0'0),(0'0'0'1),(1'1'1)
+-4526,Cube,Untagged,0,0
+	@,Transform,-4428,(0'0'0),(0'0'0'1),(1'1'1)
+-4376,WeightFlag,Untagged,0,0
+	@,Transform,-4402,(0'0'0),(0'0'0'1),(1'1'1)
+-4378,NavBounds,Untagged,0,0
+	@,Transform,-4404,(0'0'0),(0'0'0'1),(1'1'1)
+-4380,DynamicObjects,Untagged,0,0
+	@,Transform,-4406,(0'0'0),(0'0'0'1),(1'1'1)
+-4382,StaticObjects,Untagged,0,0
+	@,Transform,-4408,(0'0'0),(0'0'0'1),(1'1'1)
